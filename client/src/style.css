@@ -1,0 +1,130 @@
+/* -----------------------------
+   GLOBAL PRESET
+-------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: sans-serif;
+    background: #111;
+    color: #eee;
+}
+
+#controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#controls input {
+    width: 48px;
+    background: #111;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 3px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* -----------------------------
+   MAIN LAYOUT
+-------------------------------- */
+#layout {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* -----------------------------
+   TOP HALF (TRACK + LEADERBOARD)
+-------------------------------- */
+#top-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    width: 100%;
+    height: 100%;
+}
+
+/* -----------------------------
+   RIGHT COLUMN
+-------------------------------- */
+#right-column {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 100%;
+    height: 100%;
+}
+
+/* -----------------------------
+   TRACK AREA
+-------------------------------- */
+#track-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* -----------------------------
+   LEADERBOARD AREA
+-------------------------------- */
+#leaderboard-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+}
+
+/* -----------------------------
+    RACE CONTROL AREA
+-------------------------------- */
+#race-control-container,
+#tyre-compound-legend-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* -----------------------------
+   BOTTOM HALF (TYRE CHART)
+-------------------------------- */
+#chart-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+}
+
+/* -----------------------------
+   SVG BEHAVIOR
+-------------------------------- */
+svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* -----------------------------
+   CARS
+-------------------------------- */
+.car {
+    stroke: #000;
+    stroke-width: 1.0;
+}
+
+/* -----------------------------
+   AXES / CHART STYLE
+-------------------------------- */
+.axis path,
+.axis line {
+    stroke: #555;
+}

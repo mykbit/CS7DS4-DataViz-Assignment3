@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>client</title>
+    </head>
+    <body>
+        <div id="controls">
+            <label>Round: </label>
+            <input id="round-input" type="number" min="1" max="24" step="1" />
+        </div>
+
+        <div id="layout">
+            <div id="top-container">
+                <div id="leaderboard-container">
+                    <svg id="leaderboard-svg"></svg>
+                </div>
+                <div id="track-container">
+                    <svg id="track-svg"></svg>
+                </div>
+                <div id="right-column">
+                    <div id="race-control-container">
+                        <svg id="race-control-svg"></svg>
+                    </div>
+                    <div id="tyre-compound-legend-container">
+                        <svg id="tyre-compound-legend-svg"></svg>
+                    </div>
+                </div>
+            </div>
+
+            <div id="chart-container">
+                <svg id="tyre-chart-svg"></svg>
+            </div>
+        </div>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>
